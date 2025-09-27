@@ -1,0 +1,168 @@
+/* ===== Promo + polished form for original left-section & right-section ===== */
+
+/* scope under .registration-container so it won't affect other parts */
+.registration-container { display:flex; width:85%; max-width:1100px; margin:30px auto; background:transparent; gap:0; align-items:stretch; }
+
+/* Left: promo panel (replaces image) */
+.registration-container .left-section {
+  width:48%;
+  padding:32px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(135deg,#0b5cff 0%, #7f6bff 45%, #ff7a7a 100%);
+  color:#fff;
+  border-top-left-radius:10px;
+  border-bottom-left-radius:10px;
+  box-shadow: 0 10px 30px rgba(11,92,255,0.08);
+}
+.promo-inner { max-width:380px; }
+.promo-heading { font-size:20px; margin-bottom:10px; line-height:1.2; font-weight:700; }
+.promo-points { list-style:none; padding-left:0; margin-top:8px; }
+.promo-points li { margin:10px 0; font-weight:600; display:flex; gap:8px; align-items:flex-start; }
+.promo-cta { margin-top:14px; font-weight:700; padding:8px 10px; background:rgba(255,255,255,0.12); border-radius:8px; display:inline-block; }
+
+/* Right: form card (uses original 'right-section' class) */
+.registration-container .right-section {
+  width:52%;
+  padding:36px 32px;
+  background:#fff;
+  border-top-right-radius:10px;
+  border-bottom-right-radius:10px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.06);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.form-card-inner { width:100%; max-width:420px; }
+.form-card-inner h2 { margin-bottom:12px; color:#0b1330; font-size:24px; }
+.form-card-inner h2 span { background: linear-gradient(90deg,#ff5733,#ffcc33); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+
+/* Form inputs */
+.registration-container .form-row { margin-bottom:12px; }
+.registration-container input[type="text"],
+.registration-container input[type="email"],
+.registration-container input[type="tel"],
+.registration-container select {
+  width:100%;
+  padding:12px 14px;
+  border:1px solid #e6e9ef;
+  border-radius:8px;
+  font-size:15px;
+  outline:none;
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+.registration-container input:focus,
+.registration-container select:focus {
+  border-color:#6b8cff;
+  box-shadow: 0 8px 20px rgba(11,92,255,0.08);
+}
+
+/* submit + loader + messages */
+.registration-container .submit-btn {
+  width:100%;
+  padding:12px;
+  background: linear-gradient(90deg,#ff6b6b,#556bff);
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+}
+.registration-container .submit-btn:disabled { opacity:0.6; cursor:not-allowed; }
+
+.registration-container .loader { display:inline-block; width:16px; height:16px; border:3px solid rgba(0,0,0,0.08); border-left-color:#000; border-radius:50%; animation:spin 0.95s linear infinite; vertical-align:middle; margin-left:10px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.registration-container .msg { margin-top:10px; font-size:14px; }
+.registration-container .msg.success { color:#0b7a3d; font-weight:600; }
+.registration-container .msg.error { color:#b72828; font-weight:600; }
+
+/* responsive: stack on small screens */
+@media (max-width: 900px) {
+  .registration-container { flex-direction:column; width:94%; margin:20px auto; }
+  .registration-container .left-section,
+  .registration-container .right-section { width:100%; border-radius:10px; padding:20px; }
+  .promo-inner { max-width:100%; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+     <!-- Registration container: left = promo (uses original left-section), right = form (original right-section) -->
+<div class="registration-container">
+  <!-- Left Section (promo panel replacing previous image) -->
+  <div class="left-section">
+    <div class="promo-inner">
+      <h3 class="promo-heading">Looking for Training at the Best Software Training Institute?? 🚀</h3>
+
+      <ul class="promo-points">
+        <li>✅ One-Click Apply – Register easily.</li>
+        <li>✅ Learn from Industry Experts.</li>
+        <li>✅ Hands-On Projects & Real-world Scenarios.</li>
+        <li>✅ Regular Mock Interviews & Interview Guidance.</li>
+        <li>✅ Dedicated Support Team.</li>
+        <li>✅ Placement Assistance.</li>
+      </ul>
+
+      <p class="promo-cta">Join now to kickstart your bright career — seats limited!</p>
+    </div>
+  </div>
+
+  <!-- Right Section - Form (keeps your IDs & names intact) -->
+  <div class="right-section">
+    <div class="form-card-inner">
+      <h2>Register for <span>Bright Career</span></h2>
+
+      <form action="https://sheetdb.io/api/v1/h7mxjf8xkq26j" method="post" id="sheetdb-form-submit" novalidate>
+        <div class="form-row">
+          <input type="text" id="name" name="data[Name]" placeholder="Full Name" required />
+        </div>
+
+        <div class="form-row">
+          <input type="email" id="email" name="data[Email]" placeholder="Email" required />
+        </div>
+
+        <div class="form-row">
+          <input type="tel" id="mobilenumber" name="data[Mobile number]" placeholder="Mobile Number" pattern="[\d+\-\s]+" required />
+        </div>
+
+        <div class="form-row">
+          <select id="mainCourse" name="data[Course]" required>
+            <option value="">Select Course</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="Cloud Computing">Cloud Computing</option>
+            <option value="English">English</option>
+            <option value="Digital Marketing">Digital Marketing</option>
+            <option value="SAP">SAP</option>
+            <option value="Java Frontend">Java Frontend</option>
+            <option value="Java Backend">Java Backend</option>
+            <option value="Testing">Testing</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <select id="subCourse" name="data[Sub course]" required>
+            <option value="">Select Subcourse</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <button type="submit" id="submitBtn" class="submit-btn">Register</button>
+          <span id="loader" class="loader" aria-hidden="true" style="display:none"></span>
+        </div>
+
+        <div id="formMsg" class="msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</div>
